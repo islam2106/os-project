@@ -1,0 +1,4 @@
+programs/main_c
+programs/main_cpp
+*.class
+*.bak
