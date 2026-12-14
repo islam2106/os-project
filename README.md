@@ -1,4 +1,4 @@
-# OS Project
+# OS Project - Main Version
 Linux system administration, automation and development environment project.
 
 Contents:
