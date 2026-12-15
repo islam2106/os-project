@@ -1,4 +1,8 @@
+ HEAD
 # OS Project - Main Version
+
+# OS Project - Merged Version
+ conflict-branch
 Linux system administration, automation and development environment project.
 
 Contents:
